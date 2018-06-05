@@ -52,7 +52,6 @@ To develop locally, use the following steps:
 If you are creating a new branch, the following workflow should work:
 ```bash
 git checkout -b <BRANCH_NAME>
-# make changes
 git add .
 git commit -m "<COMMIT_MESSAGE>"
 git push --set-upstream origin <BRANCH_NAME>
