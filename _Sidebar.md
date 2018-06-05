@@ -7,7 +7,7 @@
 **[Server](https://github.com/StanfordCS194/SeePlusPlus/wiki/Server)**
 
 **Data Representation**
-  - **[Frontend Models]()**
+  - **[Frontend Models](https://github.com/StanfordCS194/SeePlusPlus/wiki/Frontend-Models)**
 
 **Components**
-  - **[IDE]()**
+  - **[IDE](https://github.com/StanfordCS194/SeePlusPlus/wiki/IDE)**
