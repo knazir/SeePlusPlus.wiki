@@ -1,0 +1,9 @@
+The IDE includes the code editor as well as the buttons getting user input. Essentially, the IDE is the entire left side of the website and encompasses all input from the user.
+
+The actual code editor uses CodeMirror to highlight and autoindent the code. To modify the css, you should edit the CodeMirror css in the public folder. In general, if you’d like to implement changes to the code editor’s behavior, please check CodeMirror’s documentation first, as most functionality is implemented by them.
+
+Additionally, a set of buttons is displayed below the editor. The visualize code button sends the code in the editor to our API, which then makes a call to the backend. At that point, buttons appear that allow users to go to the start of the visualization, move back a step, move forward a step, or end the visualization, respectively, along with buttons to create a “movie” from the visualization (or pause said movie). While the code is being visualized, editing is disabled on the code editor to prevent confusion, as edits to the code would not be reflected in the visualization. To return to editing the code, the user can choose to end the visualization, at which point the code editor becomes editable once again.
+
+Users can also jump to visualizing certain lines of code by clicking on the gutter of the respective line.
+
+To add a new button to the visualization, a button must be created in Ide.jsx (the button should have a required prop for the function to call, a type in the state’s buttonClassNames [including in revertButtons()] and be added in getControlButtons()), and the method for that button must be defined in App.jsx and passed in as a prop. Generally, buttons impact the program trace in some way, so you’ll likely need to add a method in ProgramTrace.js as well, then call that method in App.jsx (followed by our update method to re-render the components on the screen). You should look at stepNext() in App.jsx as an example.
