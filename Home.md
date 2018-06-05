@@ -1,15 +1,25 @@
-# Installing the Software
+# Development Environment
+-------------------------
+### IDE
+We develop using the WebStorm IDE. You can get a free educational license if you have access to a `.edu` email or buy a license yourself.
 
-Our IDE of choice is WebStorm, which you should install using a free educational license (if a student) or with your own money (else). Upon installing WebStorm, you should also set up our Linter, ESLint.
+You can follow [this guide](https://www.jetbrains.com/help/webstorm/eslint.html) to set up the linter, ESLint.
 
-You should also install NPM. We suggest developing on a UNIX-based machine. You can install NPM through the command pip install npm. If you don’t have pip, you can get pip with the command brew install pip.
 
+### Node and NPM
+You will need Node.js and NPM (Node Package Manager) to manage the project's dependencies. We recommend installing both through Homebrew, which you can install by following the instructions [here](https://brew.sh/).
+
+Once Homebrew is installed, you can install Node and NPM through the commands:
+```bash
+$ brew install node
+$ brew install npm
+```
 
 # Getting the Code
-
+------------------
 You can clone our Github repository with the command:
 ```bash
-git clone https://github.com/StanfordCS194/SeePlusPlus.git
+$ git clone https://github.com/StanfordCS194/SeePlusPlus.git
 ```
 
 You should open the project in WebStorm through the option to import from version control. We use Git as our version control; you should learn how to use the command-line interface as well as the WebStorm integration.
