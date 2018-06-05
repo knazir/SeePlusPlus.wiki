@@ -5,35 +5,41 @@ We develop using the WebStorm IDE. You can get a free educational license if you
 
 You can follow [this guide](https://www.jetbrains.com/help/webstorm/eslint.html) to set up the linter, ESLint.
 
-
 ### Node and NPM
 You will need Node.js and NPM (Node Package Manager) to manage the project's dependencies. We recommend installing both through Homebrew, which you can install by following the instructions [here](https://brew.sh/).
 
 Once Homebrew is installed, you can install Node and NPM through the commands:
 ```bash
-$ brew install node
-$ brew install npm
+brew install node
+brew install npm
 ```
 
 # Getting the Code
 You can clone our Github repository with the command:
 ```bash
-$ git clone https://github.com/StanfordCS194/SeePlusPlus.git
+git clone https://github.com/StanfordCS194/SeePlusPlus.git
 ```
+You can open the cloned directory in WebStorm through `File > Open`.
 
-You should open the project in WebStorm through the option to import from version control. We use Git as our version control; you should learn how to use the command-line interface as well as the WebStorm integration.
 
+# Developing Locally
+The backend is hosted at https://seepluspl.us/ and we highly recommend *not* running it locally. That being said, you can try to run it locally by mimicking the setup detailed in the [backend documentation](http://TODO_INSERT_LINK.com).
 
-# Running the Project
-
-From the main directory (SeePlusPlus), you should do the following steps:
+To set up the frontend for local development, run the following commands from the top-level directory:
 ```bash
 cd frontend
+touch .env
+echo "REACT_APP_NODE_ENV=\"development\"" > .env
+echo "REACT_APP_API_URL=\"https://seepluspl.us\"" > .env
 npm install
+```
+
+This will create a configuration file and install all dependencies through NPM. Once this is done, you can run the frontend with the command:
+```bash
 npm start
 ```
 
-You can then travel to localhost:3000 in a browser of your choice to see the local build of the project.
+It should automatically open your default browser to http://localhost:3000, or you can navigate there yourself. Any changes you make to the files will automatically refresh the web page.
 
 
 # Understanding the Code Directory System
