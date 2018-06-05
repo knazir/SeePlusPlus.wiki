@@ -30,3 +30,18 @@ npm start
 ```
 
 You can then travel to [localhost:3000](http://localhost:3000) in a browser of your choice to see the local build of the project.
+
+## Committing Code
+
+We use Github's [Pull Request](https://help.github.com/articles/about-pull-requests/) system to ensure that our code is top quality. You should run `npm start lint` (from the `frontend` directory) before committing. Tag the owners of that module to review your code, and be receptive to their feedback.
+
+```
+git checkout -b <BRANCH_NAME>
+git diff // make sure the changes are what you intended
+git add .
+git commit -m "<MESSAGE>"
+git push --set-upstream origin <BRANCH_NAME>
+```
+Open [https://github.com/StanfordCS194/SeePlusPlus.git](https://github.com/StanfordCS194/SeePlusPlus.git), and create the PR.
+
+To see suggestions for code to work on, see our [TODOs](https://drive.google.com/open?id=1C-snH7Wf-gY55WvJVhhx5M3SE4fKFhhMs89VQ-FoISw) or our [prioritization list](https://drive.google.com/open?id=1H-BtzpCO_jKuX-B85REsfOyo5EqcHVMdcljNX0WeQX8).
