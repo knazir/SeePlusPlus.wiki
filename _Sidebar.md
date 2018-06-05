@@ -12,6 +12,7 @@
   - **[Frontend Models](https://github.com/StanfordCS194/SeePlusPlus/wiki/Frontend-Models)**
 
 **Components**
+  - **[DomCard](https://github.com/StanfordCS194/SeePlusPlus/wiki/DomCard)**
   - **[IDE](https://github.com/StanfordCS194/SeePlusPlus/wiki/IDE)**
   - **[Visualization](https://github.com/StanfordCS194/SeePlusPlus/wiki/Visualization)**
   - **[Visualization Tool](https://github.com/StanfordCS194/SeePlusPlus/wiki/Visualization-Tool)**
