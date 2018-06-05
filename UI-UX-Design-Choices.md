@@ -9,7 +9,8 @@
   * Rationale: Clear separation of title and content (especially important for visualizing variable names and their values), and an approachable aesthetic. This also gives our product a distinctive look.
 * Non-invasive branding (no explicit logo displayed, just small text at the bottom), single page layout
   * Rationale: This achieves simplicity, minimizing distractions and confusion for users.
-* Colors are based on a [SUPER FANCY SAM THING]
+* Color scheme is a custom created Cubehelix pallete
+  * Rationale: Cubehelix palletes offer uniformity and consistency, while maintaining values that degrade well to grayscale.
 
 # Code Editor
 * CodeMirror for syntax highlighting
