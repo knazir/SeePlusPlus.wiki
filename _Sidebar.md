@@ -6,6 +6,8 @@
 
 **[Server](https://github.com/StanfordCS194/SeePlusPlus/wiki/Server)**
 
+**[UI/UX Design](https://github.com/StanfordCS194/SeePlusPlus/wiki/UI-UX-Design-Choices)
+
 **Data Representation**
   - **[Frontend Models](https://github.com/StanfordCS194/SeePlusPlus/wiki/Frontend-Models)**
 
