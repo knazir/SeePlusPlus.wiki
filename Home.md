@@ -1,5 +1,5 @@
-Development Environment
--------------------------
+# Development Environment
+
 ### IDE
 We develop using the WebStorm IDE. You can get a free educational license if you have access to a `.edu` email or buy a license yourself.
 
@@ -15,8 +15,7 @@ $ brew install node
 $ brew install npm
 ```
 
-Getting the Code
-------------------
+# Getting the Code
 You can clone our Github repository with the command:
 ```bash
 $ git clone https://github.com/StanfordCS194/SeePlusPlus.git
