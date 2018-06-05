@@ -23,7 +23,7 @@ You can open the cloned directory in WebStorm through `File > Open`.
 
 
 # Developing Locally
-The backend is hosted at https://seepluspl.us/ and we highly recommend *not* running it locally. That being said, you can try to run it locally by mimicking the setup detailed in the [backend documentation](http://TODO_INSERT_LINK.com).
+The backend is hosted at https://seepluspl.us/ and we highly recommend *not* running it locally. That being said, you can try to run it locally by mimicking the setup detailed in the [backend documentation](https://github.com/StanfordCS194/SeePlusPlus/wiki/Backend).
 
 To set up the frontend for local development, run the following commands from the top-level directory:
 ```bash
