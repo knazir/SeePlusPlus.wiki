@@ -1,4 +1,4 @@
-`VisualizationTool` is comprised of global variables and methods to control the state of the visualization as well as helper methods that aid in the creation and layout of `Variable-` and `StackFrameCards`. Due to the diverse nature of this file, we will describe these functions separately.
+`VisualizationTool` is comprised of static variables and methods to control the state of the visualization as well as helper methods that aid in the creation and layout of `Variable` and `StackFrameCards`. Using static variables allows us to access information about the visualization state across multiple components at any point. In all honesty, it may have been better to use something like Redux here, but we didn't. Due to the diverse nature of this file, we will describe these functions separately.
 
 ## Creation and Layout of Cards
 
