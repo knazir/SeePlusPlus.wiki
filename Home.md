@@ -7,8 +7,10 @@ You should also install NPM. We suggest developing on a UNIX-based machine. You 
 
 # Getting the Code
 
-You can clone our Github repository with the command: 
+You can clone our Github repository with the command:
+```bash
 git clone https://github.com/StanfordCS194/SeePlusPlus.git
+```
 
 You should open the project in WebStorm through the option to import from version control. We use Git as our version control; you should learn how to use the command-line interface as well as the WebStorm integration.
 
