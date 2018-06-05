@@ -29,8 +29,8 @@ To set up the frontend for local development, run the following commands from th
 ```bash
 cd frontend
 touch .env
-echo "REACT_APP_NODE_ENV=\"development\"" > .env
-echo "REACT_APP_API_URL=\"https://seepluspl.us\"" > .env
+echo "REACT_APP_NODE_ENV=\"development\"" >> .env
+echo "REACT_APP_API_URL=\"https://seepluspl.us\"" >> .env
 npm install
 ```
 
@@ -42,7 +42,10 @@ npm start
 It should automatically open your default browser to http://localhost:3000, or you can navigate there yourself. Any changes you make to the files will automatically refresh the web page.
 
 
-# Understanding the Code Directory System
+# Understanding Directory Structure
+
+## docs
+
 
 ## backend
 TODO: Kashif
