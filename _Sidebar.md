@@ -13,3 +13,4 @@
 
 **Components**
   - **[IDE](https://github.com/StanfordCS194/SeePlusPlus/wiki/IDE)**
+  - **[Visualization](https://github.com/StanfordCS194/SeePlusPlus/wiki/Visualization)**
