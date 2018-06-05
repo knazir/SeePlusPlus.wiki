@@ -1,9 +1,9 @@
 # Development Environment
 
 ### IDE
-We develop using the WebStorm IDE. You can get a free educational license if you have access to a `.edu` email or buy a license yourself.
+We develop using the WebStorm IDE. You can get a free educational license if you have access to a `.edu` email or buy a license yourself. That being said, any text editor should work fine.
 
-You can follow [this guide](https://www.jetbrains.com/help/webstorm/eslint.html) to set up the linter, ESLint.
+If you plan to use WebStorm, you can follow [this guide](https://www.jetbrains.com/help/webstorm/eslint.html) to set up the linter, ESLint using our provided configuration (`.eslintrc` in the `frontend` directory).
 
 ### Node and NPM
 You will need Node.js and NPM (Node Package Manager) to manage the project's dependencies. We recommend installing both through Homebrew, which you can install by following the instructions [here](https://brew.sh/).
