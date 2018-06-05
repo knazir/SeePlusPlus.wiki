@@ -1,5 +1,3 @@
-# Visualization 
-
 ## Rationale for Konva
 Konva is a JS framework for drawing to an HTML5 Canvas. We chose Konva as our visualization library for the following reasons:
 * Seamless react bindings
