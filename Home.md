@@ -1,5 +1,5 @@
 # Introduction to See++
-This wiki contains information about the See++ codebase. Below, you will find instructions for installing and running the code base, and the links on the side will help familiarize you with the code.
+This wiki contains information about the See++ project. Below, you will find instructions for installing and running the tool. The links in the sidebar will help familiarize you with the infrastructure and codebase.
 
 
 ## What is See++
