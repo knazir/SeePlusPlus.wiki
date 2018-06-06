@@ -1,47 +1,65 @@
 # Introduction to See++
 This wiki contains information about the See++ codebase. Below, you will find instructions for installing and running the code base, and the links on the side will help familiarize you with the code.
 
+
 ## What is See++
 See++ is a C++ memory visualization tool designed to help students in CS106B (a CS2 course). Specifically, See++ helps students understand recursion, pointers, and linked data structures by visualizing memory step by step. For more information, please see our [README](https://github.com/StanfordCS194/SeePlusPlus).
 
-## Installing the Software
 
-Our IDE of choice is [WebStorm](https://www.jetbrains.com/webstorm/), which you should install using a free educational license (if a student) or with your own money (else). Upon installing WebStorm, you should also set up our Linter, [ESLint](https://www.jetbrains.com/help/webstorm/eslint.html).
+## IDE
+We develop using the WebStorm IDE. You can get a free educational license if you have access to a `.edu` email or buy a license yourself. That being said, any text editor should work fine.
 
-You should also install [NPM](https://www.npmjs.com/get-npm). We suggest developing on a UNIX-based machine. You can install NPM through the command `pip install npm`. If you don’t have pip, you can get pip with through [brew](https://brew.sh/) with the command `brew install pip`.
+If you plan to use WebStorm, you can follow [this guide](https://www.jetbrains.com/help/webstorm/eslint.html) to set up the linter, ESLint using our provided configuration (`.eslintrc` in the `frontend` directory).
+
+
+## Node and NPM
+You will need Node.js and NPM (Node Package Manager) to manage the project's dependencies. We recommend installing both through Homebrew, which you can install by following the instructions [here](https://brew.sh/).
+
+Once Homebrew is installed, you can install Node and NPM through the commands:
+```bash
+brew install node
+brew install npm
+```
+
 
 ## Getting the Code
-
-You can clone our Github repository with the command: 
-```
+You can clone our Github repository with the command:
+```bash
 git clone https://github.com/StanfordCS194/SeePlusPlus.git
 ```
+You can open the cloned directory in WebStorm through `File > Open`.
 
-You should open the project in WebStorm through the option to import from version control. We use Git as our version control; you should learn how to use the [command-line interface](https://git-scm.com/book/en/v2/Getting-Started-The-Command-Line) as well as the [WebStorm integration](https://www.jetbrains.com/help/webstorm/using-git-integration.html).
 
-## Running the Project
+## Developing Locally
+The backend is hosted at https://seepluspl.us/ and we highly recommend *not* running it locally. That being said, you can try to run it locally by mimicking the setup detailed in the [backend documentation](https://github.com/StanfordCS194/SeePlusPlus/wiki/Backend).
 
-From the main directory (SeePlusPlus), you should do the following steps:
 
-```
+To set up the frontend for local development, run the following commands from the top-level directory:
+```bash
 cd frontend
+touch .env
+echo "REACT_APP_NODE_ENV=\"development\"" >> .env
+echo "REACT_APP_API_URL=\"https://seepluspl.us\"" >> .env
 npm install
-npm start
 ```
+This will create a configuration file and install all dependencies through NPM. Once this is done, you can run the frontend with the command:
 
-You can then travel to [localhost:3000](http://localhost:3000) in a browser of your choice to see the local build of the project.
+It should automatically open your default browser to http://localhost:3000, or you can navigate there yourself. Any changes you make to the files will automatically refresh the web page.
 
-## Committing Code
 
-We use Github's [Pull Request](https://help.github.com/articles/about-pull-requests/) system to ensure that our code is top quality. You should run `npm start lint` (from the `frontend` directory) before committing. Tag the owners of that module to review your code, and be receptive to their feedback.
+## Contributing
+To develop locally, use the following steps:
+  1. Fork the repository or create a new branch
+  2. Run the linter using the command `npm run lint` and fix any issues
+  3. Commit and push your changes
+  4. Open a pull request against the master branch, detailing your proposed changes 
 
-```
+If you are creating a new branch, the following is an example workflow:
+
+```bash
 git checkout -b <BRANCH_NAME>
-git diff // make sure the changes are what you intended
+npm run lint
 git add .
-git commit -m "<MESSAGE>"
+git commit -m "<COMMIT_MESSAGE>"
 git push --set-upstream origin <BRANCH_NAME>
 ```
-Open [https://github.com/StanfordCS194/SeePlusPlus.git](https://github.com/StanfordCS194/SeePlusPlus.git), and create the PR.
-
-To see suggestions for code to work on, see our [TODOs](https://drive.google.com/open?id=1C-snH7Wf-gY55WvJVhhx5M3SE4fKFhhMs89VQ-FoISw) or our [prioritization list](https://drive.google.com/open?id=1H-BtzpCO_jKuX-B85REsfOyo5EqcHVMdcljNX0WeQX8).
