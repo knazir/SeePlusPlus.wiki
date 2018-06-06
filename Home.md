@@ -2,7 +2,7 @@
 This wiki contains information about the See++ project. Below, you will find instructions for installing and running the tool. The links in the sidebar will help familiarize you with the infrastructure and codebase.
 
 
-## What is See++
+## What is See++?
 See++ is a C++ memory visualization tool designed to help students in CS106B (a CS2 course). Specifically, See++ helps students understand recursion, pointers, and linked data structures by visualizing memory step by step. For more information, please see our [README](https://github.com/StanfordCS194/SeePlusPlus).
 
 
