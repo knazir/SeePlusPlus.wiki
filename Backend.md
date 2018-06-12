@@ -1,5 +1,5 @@
 # Overview
-The backend consists of a series of Python scripts that run programs under a modified version of Valgrind by [Philip Guo](http://pgbovine.net/) developed for [OnlinePythonTutor](https://github.com/pgbovine/OnlinePythonTutor). When run under Valgrind, a program trace will be generated and parsed into JSON that can be used by the frontend to visualize the program's execution.
+The backend consists of a series of Python scripts that run programs under a modified version of Valgrind developed by [Philip Guo](http://pgbovine.net/) for [OnlinePythonTutor](https://github.com/pgbovine/OnlinePythonTutor). When run under Valgrind, a program trace will be generated and parsed into JSON that can be used by the frontend to visualize the program's execution.
 
 We use [WSGI](https://wsgi.readthedocs.io/en/latest/) to allow the Python scripts to process web requests. For more information, read our [server documentation](https://github.com/StanfordCS194/SeePlusPlus/wiki/Server)
 
