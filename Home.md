@@ -51,6 +51,7 @@ It should automatically open your default browser to http://localhost:3000, or y
 Below is a diagram showing the basic flow of the App as well as its architecture:
 ![Architecture Diagram](https://i.imgur.com/d81vqWE.png)
 
+
 ## Contributing
 To develop locally, use the following steps:
   1. Fork the repository or create a new branch
