@@ -9,7 +9,12 @@ Our server is hosted via AWS and is pointed to by https://seepluspl.us/ with SSL
 │       ├── lib                  # libraries required to run user programs
 │       │   └── valgrind-3.11.0  # modified version of Valgrind
 │       └── programs             # user programs will be temporary created and executed here, then removed
-├── usr
+│           └── cli              # all programs run through the CLI script
+└── usr
     └── bin
         └── wsgi_bin             # all top-level WSGI scripts that can be directly accessed via Apache
 ```
+
+# Useful Tools
+* `/var/spp/run_trace.sh`: Allows you to run programs that exist in `/var/spp/programs/cli`
+* `/var/spp/lib/auto-everything.sh`: Make and install the modified version of Valgrind in `/var/spp/lib/valgrind-3.11.0`
