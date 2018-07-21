@@ -43,7 +43,9 @@ echo "REACT_APP_API_URL=\"https://seepluspl.us\"" >> .env
 npm install
 ```
 This will create a configuration file and install all dependencies through NPM. Once this is done, you can run the frontend with the command:
-
+```bash
+npm start
+```
 It should automatically open your default browser to http://localhost:3000, or you can navigate there yourself. Any changes you make to the files will automatically refresh the web page.
 
 
