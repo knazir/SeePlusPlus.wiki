@@ -19,4 +19,4 @@ The following is a high-level overview of how the backend executes user programs
 # Notable Modifications
 * Complete overhaul of OPT's `run_cpp_backend.py` script to work with the WSGI environment (now `wsgi_backend.py`)
 * Removal of modified Valgrind's aversion to Unions. Unions are instead treated as structs by prepending `#define union struct` to every submitted program.
-* Replace hard-coded stdout text file with system command to make temporary files, allowing concurrent program execution without separate VMs or containers
+* Replace hard-coded stdout text file with system call to make temporary files, allowing concurrent program execution without separate VMs or containers (though we should really look into Docker...)
