@@ -11,7 +11,7 @@ We use [WSGI](https://wsgi.readthedocs.io/en/latest/) to allow the Python script
 # Program Flow
 The following is a high-level overview of how the backend executes user programs and produces program traces:
 1. Web request is accepted by `wsgi_backend.py`, where all parameters such as language and code are parsed
-2. Program is compiled with specific flags to disable optimization, output buffering, and vulnerabilities such as file I/O and system commands
+2. Program is compiled with specific flags to disable optimization, output buffering, and vulnerabilities such as file I/O and system calls
 3. Compiled program is run under Valgrind and generates a trace file containing steps in its execution
 4. Output is parsed and formatted into JSON by `vg_to_opt_trace.py`
 5. Response is sent by `wsgi_backend.py` containing parsed program trace
